@@ -1,0 +1,24 @@
+body {
+    background-image: url(images/ip.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position-x: center;
+    background-attachment: scroll;
+   
+}
+header{
+    color: blue;
+    background-color: white;
+}
+nav ul{
+    display: flex;
+    padding: 20
+}
+nav ul li {
+    padding: 20px;
+}
+footer{
+    background-color: white;
+    color:blue;
+    position:
+}
